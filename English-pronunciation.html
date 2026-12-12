@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英语发音实战要点</title>
+<style>
+  :root {
+    --bg: #FFFFFF; --surface: #F3F3F3; --text: #1A1A1A;
+    --accent: #0078D4; --border: #E0E0E0; --muted: #666;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1E1E1E; --surface: #2D2D2D; --text: #E8E8E8;
+      --accent: #4CC2FF; --border: #444; --muted: #AAA;
+    }
+  }
+  [data-theme="dark"] {
+    --bg: #1E1E1E; --surface: #2D2D2D; --text: #E8E8E8;
+    --accent: #4CC2FF; --border: #444; --muted: #AAA;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; border-radius: 0 !important; }
+  body { font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif; background: var(--bg); color: var(--text); padding: 1.5rem; transition: 0.2s; }
+  header { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--accent); padding-bottom: 1rem; margin-bottom: 1.5rem; }
+  h1 { font-size: 1.5rem; font-weight: 300; letter-spacing: 1px; }
+  .theme-toggle { background: var(--surface); color: var(--text); border: 1px solid var(--border); padding: 0.5rem 1rem; cursor: pointer; font-size: 0.9rem; transition: 0.2s; }
+  .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+  
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+  details { background: var(--surface); border: 1px solid var(--border); transition: 0.2s; }
+  details[open] { border-color: var(--accent); }
+  summary { padding: 1rem 1.2rem; cursor: pointer; font-weight: bold; font-size: 1rem; display: flex; justify-content: space-between; align-items: center; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: '+'; font-size: 1.3rem; color: var(--accent); }
+  details[open] summary::after { content: '-'; }
+  
+  .content { padding: 0 1.2rem 1.2rem; border-top: 1px solid var(--border); font-size: 0.9rem; line-height: 1.6; margin-top: 0.5rem; padding-top: 1rem; }
+  .content ul { padding-left: 1.2rem; margin-bottom: 0.5rem; }
+  .content li { margin-bottom: 0.5rem; }
+  .highlight { color: var(--accent); font-weight: 600; }
+  .box { background: var(--bg); border: 1px solid var(--border); padding: 0.6rem; margin-top: 0.6rem; font-family: monospace; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>英语发音实战要点</h1>
+  <button class="theme-toggle" id="themeToggle">🌙 深色</button>
+</header>
+<main class="grid">
+  
+  <details>
+    <summary>1. 弱读 (Weak Forms)</summary>
+    <div class="content">
+      <p>句子重音在实词，功能词（介词/代词/连词）常被压缩。</p>
+      <ul>
+        <li><span class="highlight">the</span>: /ðə/ (辅音前) / /ði/ (元音前)</li>
+        <li><span class="highlight">and</span>: /ænd/ → /ən/ 或 /n/</li>
+        <li><span class="highlight">to</span>: /tuː/ → /tə/</li>
+        <li><span class="highlight">for</span>: /fɔːr/ → /fər/</li>
+        <li><span class="highlight">have</span>: /hæv/ → /əv/ (助动词时 h 脱落)</li>
+        <li><span class="highlight">can</span>: /kæn/ → /kən/ (否定 can't 永远强读)</li>
+        <li><span class="highlight">you</span>: /juː/ → /jə/</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>2. 连读 (Linking)</summary>
+    <div class="content">
+      <p>前词结尾和后词开头连起来，像长单词。</p>
+      <ul>
+        <li><strong>辅音 + 元音</strong>: like~another, cup~of tea</li>
+        <li><strong>辅音 + 半元音</strong>: Thank~you, Did~you</li>
+        <li><strong>元音 + 元音</strong>: I~am (I yam), go~on (go won)</li>
+      </ul>
+      <div class="box">"in the morning" 听起来像 "inə morning"</div>
+    </div>
+  </details>
+
+  <details>
+    <summary>3. 吞音/省音 (Elision)</summary>
+    <div class="content">
+      <p>省力原则，某些音直接消失。</p>
+      <ul>
+        <li><strong>词尾 t/d 消失</strong>: jus' now, han' me</li>
+        <li><strong>and 中的 d 消失</strong>: you 'n me</li>
+        <li><strong>h 开头词吞音</strong>: tell 'im (tell him), give 'er (give her)</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>4. 失去爆破 (Loss of Plosion)</summary>
+    <div class="content">
+      <p>两个爆破音（p, b, t, d, k, g）相遇，前一个只做口型不送气。</p>
+      <ul>
+        <li><strong>grea(t) book</strong>: t 只做口型，直接发 b</li>
+        <li><strong>goo(d) boy</strong>: d 只做口型，直接发 b</li>
+        <li><strong>a bi(g) car</strong>: g 只做口型，直接发 k</li>
+      </ul>
+      <p style="font-size:0.85rem; color:var(--muted);">* 这是听力中非常重要的“停顿感”来源。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>5. 变音/同化 (Assimilation)</summary>
+    <div class="content">
+      <p>相邻的音互相影响，变成第三个音。</p>
+      <ul>
+        <li><strong>t + j → tʃ</strong>: Can't you → Can-chu</li>
+        <li><strong>d + j → dʒ</strong>: Did you → Di-dju</li>
+        <li><strong>s + j → ʃ</strong>: Miss you → Mish-you</li>
+        <li><strong>词尾浊音同化</strong>: bad girl → baggirl, good cook → googcook</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>6. 美国儿化音与 /t/ 浊化</summary>
+    <div class="content">
+      <ul>
+        <li><strong>R 音卷舌</strong>: car, hard, teacher (所有的 r 都要卷舌)</li>
+        <li><strong>Flap T (闪音)</strong>: water → wader, better → bedder, little → liddle<br><em>注意：两个元音之间的 t 会变得像 d。</em></li>
+        <li><strong>喉塞音</strong>: 在 /n/ 后的 t 常被吞掉，如 internet → innernet, twenty → twenny。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>7. 地狱级辅音堆叠</summary>
+    <div class="content">
+      <ul>
+        <li><span class="highlight">-ths</span> (/θs/): months, cloths, strengths <br><em>技巧：发完 /θ/ 舌尖贴着上齿龈滑回发 /s/。</em></li>
+        <li><span class="highlight">-thes</span> (/ðz/): clothes <br><em>注意：浊辅音，不要读成 cloths。</em></li>
+        <li><span class="highlight">-xts / -sks</span>: texts, asks</li>
+        <li><span class="highlight">sixths</span> /sɪksθs/: 母语者也常偷懒简化成 /sɪks/ 或 /sɪksθ/。</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>8. 中式口音高回报音</summary>
+    <div class="content">
+      <p>保留口音没问题，但为了提高可懂度，优先修这几个：</p>
+      <ul>
+        <li><strong>词尾辅音</strong>交代清楚 (-t/-d/-s/-z)</li>
+        <li><strong>辅音簇</strong>别加元音 (street 别读 si-tree-t)</li>
+        <li><strong>th /ð, θ/</strong> 咬舌尖，别读 s/z (think ≠ sink)</li>
+        <li><strong>v</strong> 上齿碰下唇，别读 w (very ≠ wery)</li>
+        <li><strong>长短元音</strong>区分 (ship / sheep, full / fool)</li>
+      </ul>
+    </div>
+  </details>
+
+</main>
+<script>
+  const toggle = document.getElementById('themeToggle');
+  const root = document.documentElement;
+  const saved = localStorage.getItem('theme');
+  if (saved) root.setAttribute('data-theme', saved);
+  function updateText() {
+    const isDark = root.getAttribute('data-theme') === 'dark' || (!root.hasAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    toggle.textContent = isDark ? '☀️ 浅色' : '🌙 深色';
+  }
+  updateText();
+  toggle.onclick = () => {
+    const isDark = root.getAttribute('data-theme') === 'dark' || (!root.hasAttribute('data-theme') && matchMedia('(prefers-color-scheme: dark)').matches);
+    root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+    localStorage.setItem('theme', isDark ? 'light' : 'dark');
+    updateText();
+  };
+</script>
+</body>
+</html>
